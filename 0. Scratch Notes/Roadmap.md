@@ -8,7 +8,6 @@ kanban-plugin: board
 
 - [ ] Create the [[Crew]] ^u9sdzf
 - [ ] Create [[Varziur Namon]], the Quest Giver
-- [ ] Define Hex map rules ^tl4lmt
 - [ ] Create a map for the [[Forgotten Rock]]
 - [ ] Create the [[Crew | Crew's]] ship and name it
 - [ ] Define available [[Ancestries]]
@@ -17,6 +16,7 @@ kanban-plugin: board
 
 ## In Progress
 
+- [ ] Define Hex map rules ^tl4lmt
 - [ ] Start the Hex Map ^pw0m55
 
 

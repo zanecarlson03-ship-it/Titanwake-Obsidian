@@ -22,4 +22,4 @@ type: index
 | [Perks](Perks.md)                             | 7           |
 | [Rewards](Rewards.md)                         | 13          |
 | [Tests](Tests.md)                             | 9           |
-| [The Basics](The%20Basics.md)                 | 1           |
+| [The Basics](2.0%20Mechanics/Rules/Chapters/The%20Basics.md)                 | 1           |

@@ -1,6 +1,6 @@
 ---
 type: hexcartographer
-created: 2026-07-17
+created: 2026-07-29
 ---
 
 # HEX- The Bloodless Sea
