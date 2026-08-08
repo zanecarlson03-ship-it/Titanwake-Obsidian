@@ -1,15 +1,11 @@
- 
-
-
 ## Timeline
 
 1. Brief on Titanwake
+	- Make a name for old Titanwake continent.
 2. Campaign Pitch
 3. Homebrew Rules - [[Clocks]], [[Hexcrawl Rules]]
 4. Create Characters
 5. Create Crew
-
-
 
 ## Campaign Pitch
 On a hot summer night [[Hagaan]], a young ambitious human, barges into the Jarl's Great Hall. He bears secrets of great value. He has found a lead for the location of the long lost legendary [[Hidden Treasure]] among his inheritance. The Jarl's sages conclude the treasure lies somewhere in the Bloodless Sea. The Jarl immediately begins preparation. [[Hagaan]], despite his pleas, was cast aside and the Jarl's son was put in charge of the expedition. 
@@ -34,7 +30,7 @@ Show [[Player HEX map.hexcartographer]]
 ## Create Characters
 CONSIDER PAIRING WITH ANOTHER CHARACTER
 ### 1. Choose Ancestries (10 min)
-- [[Devil]]
+- [[Devil]] 
 - [[Human]]
 - [[Polder]]
 - [[Orc]]
@@ -50,26 +46,29 @@ CONSIDER PAIRING WITH ANOTHER CHARACTER
 Do not worry about Languages
 
 ### 3. Choose Career and Ship Position (20 min)
-- Captain
-- First Mate
-- Quartermaster
-- Bosun
-- Navigator
-- Navigator’s mate
-- Master Gunner
-- Sail Master
-- Ship Mage
-- Carpenter 
-- Cook
-- Surgeon
-- Master of Arms
-- Powder Monkey
+- Captain - [[Hagaan]]
+- First Mate - Ian
+- Quartermaster - Jared
+- Bosun - X
+- Navigator’s mate - X
+- Master Gunner - X
+- Sail Master 
+- Ship Mage 
+- Carpenter
+- Capenter's Mate
+- Cook - Hailey
+- Surgeon - X
+- Master of Arms - X
+- Spark Hand - Dylan
 - Negotiator
-- Cabin Boy 
+- Cabin Boy - X
 - Lookout
-- Musician
+- Musician - X
 - Soldier
 - Faith Keeper
+- Stowaway - Aidan
+- Beast Master
+- Got on the wrong boat - X
 
 ### 4. Choose Class (30 min)
 

@@ -11,8 +11,6 @@ A smaller gang of Kobolds. 1 [[Kobold Shieldbearer]]
 
 3 [[Human Warrior | Human Mercenaries]]
 
-1 [[Polder]] Cook
-
 1 Orc Mage
 
 1 [[Unquiet Spirit]]

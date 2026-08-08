@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e436fdd835084c30",
+        "id": "f464daa07d4aecad",
         "type": "tabs",
         "children": [
           {
-            "id": "dab42730a4f0f6a2",
+            "id": "eecdb9d0856f1657",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -18,244 +18,34 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "Draw Steel Heroes",
+                  "title": "Crew members",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/Draw Steel Heroes.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Draw Steel Heroes\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":1189,\"ch\":2},\"to\":{\"line\":1196,\"ch\":86}},\"scroll\":1183.4518229166667}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"0. Scratch Notes/Crew members.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Crew members\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":20},\"to\":{\"line\":15,\"ch\":20}},\"scroll\":0}"
                 },
                 {
-                  "title": "Session 0 planning",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":90,\"ch\":0},\"to\":{\"line\":90,\"ch\":0}},\"scroll\":70.09664351851852}"
-                },
-                {
-                  "title": "Crew's Ship",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"z_Assets/Crew's Ship.png\"},\"icon\":\"lucide-image\",\"title\":\"Crew's Ship\"}",
+                  "title": "Workbench",
+                  "icon": "lucide-trello",
+                  "state": "{\"type\":\"kanban\",\"state\":{\"file\":\"0. Scratch Notes/Workbench.md\",\"kanbanViewState\":{\"kanban-plugin\":\"board\",\"list-collapse\":[false,false,false]}},\"icon\":\"lucide-trello\",\"title\":\"Workbench\"}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Mission",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Mission.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Mission\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 },
                 {
                   "title": "Members",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Members\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}}}"
                 },
                 {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Jared's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Jared's Character/Jared's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Jared's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Jared's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Jared's Character/Jared's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Jared's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Jared's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Jared's Character/Jared's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Jared's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Hailey's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Hailey's Character/Hailey's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Hailey's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Dylan's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Dylan's Character/Dylan's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Dylan's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Aidans's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Aidan's Character/Aidans's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Aidans's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "DrawSteel_CharacterSheetBlank",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"z_Assets/DrawSteel_CharacterSheetBlank.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"DrawSteel_CharacterSheetBlank\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Jared's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Jared's Character/Jared's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Jared's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Hailey's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Hailey's Character/Hailey's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Hailey's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Session 0 planning",
+                  "title": "Crew members",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":21},\"to\":{\"line\":5,\"ch\":21}}}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Human",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.1 Players/Ancestries/Human.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Human\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":34,\"ch\":94},\"to\":{\"line\":34,\"ch\":94}},\"scroll\":48.805859375}"
-                },
-                {
-                  "title": "_Index",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.1 Players/Ancestries/_Index.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"_Index\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":14,\"ch\":3},\"to\":{\"line\":14,\"ch\":3}},\"scroll\":1.297709923664122}"
-                },
-                {
-                  "title": "_Index",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.2 Encounters/Bestiary/Monsters/_Index.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"_Index\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":263,\"ch\":2},\"to\":{\"line\":263,\"ch\":2}},\"scroll\":231.11720713209877}"
-                },
-                {
-                  "title": "Character Details",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. The Players/Ian's Character/Character Details.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Character Details\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Ian's Character Sheet",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"1. The Players/Ian's Character/Ian's Character Sheet.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"Ian's Character Sheet\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Character Details",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. The Players/Ian's Character/Character Details.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Character Details\"}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"0. Scratch Notes/Crew members.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Crew members\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
                 },
                 {
                   "title": "Session 0 planning",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":67,\"ch\":4},\"to\":{\"line\":67,\"ch\":4}},\"scroll\":44.41493055555556}"
-                },
-                {
-                  "title": "Hakaan",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.1 Players/Ancestries/Hakaan.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Hakaan\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":0},\"to\":{\"line\":13,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Session 0 planning",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":40,\"ch\":14},\"to\":{\"line\":40,\"ch\":14}},\"scroll\":21.141414141414142}"
-                },
-                {
-                  "title": "Player HEX map",
-                  "icon": "map",
-                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"Player HEX map\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Player HEX map.hexcartographer",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Player HEX map.hexcartographer\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Session 0 planning",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":21,\"ch\":0},\"to\":{\"line\":21,\"ch\":0}},\"scroll\":1.2916666666666667}"
-                },
-                {
-                  "title": "Draw Steel Heroes",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/Draw Steel Heroes.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Draw Steel Heroes\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":3,\"ch\":0},\"to\":{\"line\":3,\"ch\":0}}}"
-                },
-                {
-                  "title": "Crew members",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"0. Scratch Notes/Crew members.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Crew members\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":24,\"ch\":1},\"to\":{\"line\":24,\"ch\":1}},\"scroll\":0}"
-                },
-                {
-                  "title": "Session 0 planning",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":24,\"ch\":0},\"to\":{\"line\":24,\"ch\":0}}}"
-                },
-                {
-                  "title": "Crew members",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"0. Scratch Notes/Crew members.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Crew members\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Session 0 planning",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Player HEX map",
-                  "icon": "map",
-                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"Player HEX map\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Player HEX map.hexcartographer",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Player HEX map.hexcartographer\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
+                  "eState": "{\"cursor\":{\"from\":{\"line\":71,\"ch\":0},\"to\":{\"line\":71,\"ch\":0}},\"scroll\":93.7129898645253}"
                 }
               ]
             },
@@ -268,56 +58,6 @@
               },
               "icon": "lucide-file",
               "title": "Session 0 planning"
-            }
-          },
-          {
-            "id": "5607834f09a452d1",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Player HEX map.hexcartographer",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Player HEX map.hexcartographer\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "hex-cartographer",
-              "state": {
-                "file": "1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md"
-              },
-              "icon": "map",
-              "title": "Player HEX map"
-            }
-          },
-          {
-            "id": "46e6978c3c45cb18",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.0 Mechanics/2.0 Homebrew/Hexcrawl Rules/Hexcrawl Rules.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hexcrawl Rules"
             }
           }
         ]
@@ -349,9 +89,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -372,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Connections",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -402,8 +140,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -432,7 +169,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "z_Assets/Crew's Ship.png",
+                "file": "2.0 Mechanics/2.1 Players/Classes/Classes By Level/Fury/1st Level Features.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -442,7 +179,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Crew's Ship"
+              "title": "Backlinks for 1st Level Features"
             }
           },
           {
@@ -535,11 +272,11 @@
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Session 0 planning"
             }
           },
           {
-            "id": "b3da545661287e63",
+            "id": "f21bb8518a2c3768",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -558,7 +295,7 @@
             }
           },
           {
-            "id": "e80b5c533532432c",
+            "id": "a94719c08949b8fc",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -578,31 +315,6 @@
           }
         ],
         "currentTab": 6
-      },
-      {
-        "id": "88d02f1dc7627978",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "291d9cbc26ece2ca",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "fantasy-statblocks-creature-pane",
-              "state": {},
-              "icon": "skull",
-              "title": "Combatant"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
@@ -610,6 +322,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "templater-obsidian:Templater": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -622,49 +335,47 @@
       "obsidian-kanban:Create new board": false,
       "obsidian-5e-statblocks:Open Creature pane": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false,
-      "hex-cartographer:Create Hex Map": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dab42730a4f0f6a2",
+  "active": "eecdb9d0856f1657",
   "lastOpenFiles": [
-    "2.0 Mechanics/Draw Steel Heroes.md",
-    "2.0 Session Journals/Session 0 planning.md",
-    "z_Assets/Ian's Character.pdf",
-    "2.0 Mechanics/2.2 Encounters/Conditions/_Index.md",
-    "2.0 Mechanics/2.2 Encounters/Conditions/Dazed.md",
-    "z_Assets/Crew's Ship.png",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Mission.md",
+    "0. Scratch Notes/Crew members.md",
+    "0. Scratch Notes/Workbench.md",
     "2.0 Mechanics/2.5 Factions and Groups/Crew/Members.md",
-    "1. The Players/Ian's Character/Ian's Character Sheet.pdf",
-    "1. The Players/Jared's Character/Jared's Character Sheet.pdf",
+    "2.0 Session Journals/Session 0 planning.md",
     "2.0 Mechanics/2.0 Homebrew/Hexcrawl Rules/Hexcrawl Rules.md",
-    "1. The Players/Hailey's Character/Hailey's Character Sheet.pdf",
-    "1. The Players/Dylan's Character/Dylan's Character Sheet.pdf",
-    "1. The Players/Aidan's Character/Aidans's Character Sheet.pdf",
-    "z_Assets/DrawSteel_CharacterSheetBlank.pdf",
-    "2.0 Mechanics/2.1 Players/Ancestries/Human.md",
-    "2.0 Mechanics/2.1 Players/Ancestries/_Index.md",
-    "2.0 Mechanics/2.2 Encounters/Bestiary/Monsters/_Index.md",
-    "1. The Players/Ian's Character/Character Details.md",
-    "2.0 Mechanics/2.1 Players/Ancestries/Hakaan.md",
     "1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md",
     "2.0 Mechanics/2.0 Homebrew/Clocks/Clocks.md",
-    "1. Titanwake/The Bloodless Sea/Hidden Treasure.md",
-    "1. The Players/Aidan's Character",
-    "1. The Players/Jared's Character",
-    "1. The Players/Hailey's Character",
-    "2.0 Mechanics/2.5 Factions and Groups/Jarlsborn Clan/Jarlsborn Clan.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Valkar Dynasty.md",
-    "2.0 Mechanics/2.4 NPCs/Hagaan.md",
+    "1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md",
     "0. Scratch Notes/Session 0.md",
-    "1. Titanwake/The Bloodless Sea/Forgotten Rock/Crew Camp.md",
-    "1. Titanwake/The Bloodless Sea/Forgotten Rock/Untitled.md",
-    "2.0 Mechanics/2.4 NPCs/2.4 NPCs.md",
-    "2.0 Mechanics/2.4 NPCs/Varziur Namon.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Troubadour/9th-Level Features/Jam Session.md",
+    "z_Assets/Ian's Character.pdf",
+    "z_Assets/DrawSteel_CharacterSheetBlank.pdf",
+    "z_Assets/Crew's Ship.png",
+    "2.0 Mechanics/2.5 Factions and Groups/Zhin-Tao Shinobi/Zhin-Tao Shinobi.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Valkar Dynasty.md",
+    "2.0 Mechanics/2.5 Factions and Groups/The Iekita Tribe/The Iekita Tribe.md",
     "2.0 Mechanics/2.5 Factions and Groups/Synod of Opulence/Synod of Opulence.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Jarlsborn Clan/Jarlsborn Clan.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Mission.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Crew.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Zhin-Tao Shinobi",
+    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty",
+    "2.0 Mechanics/2.5 Factions and Groups/The Iekita Tribe",
+    "2.0 Mechanics/2.5 Factions and Groups/Synod of Opulence",
+    "2.0 Mechanics/2.5 Factions and Groups/Jarlsborn Clan",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew",
     "2.0 Mechanics/2.5 Factions and Groups/2.5 Factions and Groups.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Zhin-Tao Shinobi/Zhin-Tao Shinobi.md"
+    "2.0 Mechanics/2.5 Factions and Groups",
+    "2.0 Mechanics/2.4 NPCs/Varziur Namon.md",
+    "2.0 Mechanics/2.4 NPCs/Hagaan.md",
+    "2.0 Mechanics/2.4 NPCs/2.4 NPCs.md",
+    "2.0 Mechanics/2.4 NPCs",
+    "2.0 Mechanics/2.3 Rewards/Titles/Titles.md",
+    "2.0 Mechanics/2.3 Rewards/Boons/Boons.md",
+    "2.0 Mechanics/2.3 Rewards/Boons/Boon of the Bloodless.md",
+    "1. Titanwake/The Bloodless Sea/Forgotten Rock/Forgotten Rock.md",
+    "1. Titanwake/The Bloodless Sea/Forgotten Rock/Untitled.md"
   ]
 }
