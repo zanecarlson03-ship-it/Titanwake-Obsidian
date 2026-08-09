@@ -1,3 +1,7 @@
+---
+tags:
+  - Titanwake
+---
 
 ## About 
 A High Priest of the [[Synod of Opulence]]. A group dedicated to extreme wealth, and whatever deity will bring it to them. A keen alchemist, but a horrible gambling addict. 

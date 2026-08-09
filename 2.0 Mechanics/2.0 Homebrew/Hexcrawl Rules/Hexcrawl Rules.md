@@ -1,3 +1,8 @@
+---
+tags:
+  - Titanwake
+---
+
 ## Overview
 The [[Crew]] must navigate the [[The Bloodless Sea]] to survive, explore, and discover [[Hidden Treasure]]. Here is a set of rules outlining how the party can traverse the [[HEX- The Bloodless Sea.hexcartographer |Hex Map]]. The party has a limited number of supplies for a day. A hex is three miles across.
 

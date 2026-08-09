@@ -1,6 +1,6 @@
 ---
 type: hexcartographer
-created: 2026-07-29
+created: 2026-08-09
 ---
 
 # HEX- The Bloodless Sea
@@ -1713,9 +1713,9 @@ created: 2026-07-29
   ],
   "borders": [],
   "gridSize": 30,
-  "zoom": 2.8274910491727763,
-  "offX": 455.7513208244076,
-  "offY": 345.9080896606352,
+  "zoom": 0.6599161961039375,
+  "offX": 604.5,
+  "offY": 403,
   "settings": {
     "colorPalette": [
       "#3295D2",
@@ -1787,7 +1787,7 @@ created: 2026-07-29
       "insertAfter": null
     },
     "masterColor": "#0000ff",
-    "editMode": false,
+    "editMode": true,
     "hexColorColor": "#6CC261",
     "lastUsedTextSize": 6,
     "lastUsedTextOutline": true,
@@ -1798,7 +1798,7 @@ created: 2026-07-29
     "viewportSaved": true,
     "hexOrientation": true
   },
-  "centerWorldX": 52.60801063158483,
-  "centerWorldY": 31.686010240625244
+  "centerWorldX": 0,
+  "centerWorldY": 0
 }
 ```

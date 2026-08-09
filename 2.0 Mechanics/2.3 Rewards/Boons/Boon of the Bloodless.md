@@ -1,3 +1,9 @@
+---
+tags:
+  - Titanwake
+---
+
+
 ## Description
 This[[Boons | boon]] grants a creature the ability to become unrestricted by water, allowing it to walk along the ocean floor. This boon takes a toll on the body, as it requires the user to be drained of blood and the body must be preserved with a special mystic art known only by [[The Iekita Tribe]].
 

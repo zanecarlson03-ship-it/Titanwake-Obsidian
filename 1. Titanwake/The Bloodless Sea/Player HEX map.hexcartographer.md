@@ -1,6 +1,6 @@
 ---
 type: hexcartographer
-created: 2026-08-01
+created: 2026-08-09
 ---
 
 # Player HEX map
@@ -1689,9 +1689,9 @@ created: 2026-08-01
   ],
   "borders": [],
   "gridSize": 30,
-  "zoom": 2.19554696536747,
-  "offX": 609.2072275776787,
-  "offY": 372.14263853005093,
+  "zoom": 1.8687874669817726,
+  "offX": 509.2763165624332,
+  "offY": 457.1178121895163,
   "settings": {
     "colorPalette": [
       "#3295D2",
@@ -1763,7 +1763,7 @@ created: 2026-08-01
       "insertAfter": null
     },
     "masterColor": "#CD6155",
-    "editMode": true,
+    "editMode": false,
     "hexColorColor": "#000000",
     "lastUsedTextSize": 6,
     "lastUsedTextOutline": true,
@@ -1774,7 +1774,7 @@ created: 2026-08-01
     "viewportSaved": true,
     "hexOrientation": false
   },
-  "centerWorldX": -2.1439885604500764,
-  "centerWorldY": 14.054521245362862
+  "centerWorldX": 50.95479562015684,
+  "centerWorldY": -11.567828108581363
 }
 ```

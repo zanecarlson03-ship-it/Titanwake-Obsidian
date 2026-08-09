@@ -1,3 +1,8 @@
+---
+tags:
+  - Titanwake
+---
+
 Clocks are tools to track progress. A clock has multiple fillable sections. If a clock is completely filled something happens!
 
 Factions often have clocks, NPCs can have clocks. A clock will have a label, which will make the clock self evident.
