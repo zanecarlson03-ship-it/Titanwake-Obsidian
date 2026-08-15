@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bf88f3ea799a1716",
+        "id": "eb550ac8ceb2b4ea",
         "type": "tabs",
         "children": [
           {
-            "id": "c1abe4efc2150c5c",
+            "id": "b8c955e0a58a4efe",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -18,56 +18,9 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "Dink Sawtooth",
+                  "title": "Hailey's Character",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Dink Sawtooth.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Dink Sawtooth\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                },
-                {
-                  "title": "Nub",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Nub.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Nub\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                },
-                {
-                  "title": "Mildred Underhill",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Mildred Underhill.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Mildred Underhill\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":97},\"to\":{\"line\":7,\"ch\":97}}}"
-                },
-                {
-                  "title": "Redd Holloman",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Redd Holloman.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Redd Holloman\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":0},\"to\":{\"line\":13,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "_Member index"
-            }
-          },
-          {
-            "id": "b6d896f8674703a6",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "1. Party",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/1. Party.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"1. Party\"}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Hailey's Character/Hailey's Character.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Hailey's Character\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
                 }
               ]
@@ -75,12 +28,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "z_Templates/Command.md",
+                "file": "z_Templates/Player Character Template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Command"
+              "title": "Player Character Template"
             }
           }
         ]
@@ -165,8 +118,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -292,7 +244,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
+                "file": "z_Templates/Player Character Template.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -390,17 +342,27 @@
       "hex-cartographer:Create Hex Map": false
     }
   },
-  "active": "c1abe4efc2150c5c",
+  "active": "b8c955e0a58a4efe",
   "lastOpenFiles": [
-    "z_Scripts/callout.js",
+    "1. Party/Hailey's Character/Hailey's Character.md",
+    "z_Templates/Player Character Template.md",
+    "z_Templates/Callout.md",
     "z_Templates/Command.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Ygrid Storme.md",
+    "1. Party/Ian's Character/Ian's Character.md",
+    "1. Party/Dylan's Character/Dylan's Character.md",
+    "1. Party/Aidan's Character/Aidan's Character.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Mission.md",
+    "README.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "2026-08-15.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
+    "z_Scripts/callout.js",
     "z_Scripts/command.js",
     "1. Party/1. Party.md",
     "z_Scripts/Command.js",
     "z_Scripts/New Text Document.txt",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
-    "z_Templates/Callout.md",
-    "1. Party/Hailey's Character/Hailey's Character.md",
     "z_Scripts/calloutTemplate.js",
     "z_Scripts",
     "2.0 Mechanics/Draw Steel Heroes.md",
@@ -419,17 +381,9 @@
     "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Mildred Underhill.md",
     "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Redd Holloman.md",
     "1. Party/Jared's Character/Jared's Character.md",
-    "1. Party/Ian's Character/Ian's Character.md",
-    "1. Party/Dylan's Character/Dylan's Character.md",
-    "1. Party/Aidan's Character/Aidan's Character.md",
     "1. Titanwake/The Bloodless Sea/The Bloodless Sea.md",
-    "2.0 Mechanics/2.0 Homebrew/2.0 Homebrew.md",
-    "2.0 Mechanics/2.0 Homebrew/Hexcrawl Rules/Hexcrawl Rules.md",
-    "2.0 Mechanics/2.4 NPCs/Hagaan.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Zhin-Tao Shinobi/Zhin-Tao Shinobi.md",
     "1. The Players/Jared's Character/Jared's Character Sheet.pdf",
     "1. The Players/Ian's Character/Ian's Character Sheet.pdf",
-    "1. The Players/Hailey's Character/Hailey's Character Sheet.pdf",
     "z_Assets/Crew's Ship.png"
   ]
 }
