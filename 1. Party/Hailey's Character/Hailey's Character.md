@@ -81,5 +81,3 @@ tags:
 
 >[!info]- Complication
 >![[Voice in Your Head]]
-
-<% tp.user.calloutTemplate("note") %>
