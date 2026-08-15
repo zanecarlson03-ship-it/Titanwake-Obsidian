@@ -19,6 +19,7 @@ module.exports = {
   warning: (text) => formatAsCallout(text, "warning"),
   nestEmbedNote: (title, strArray) => formatAsNestedEmbeddedCallout(title, strArray, "note"),
   nestEmbedTip: (title, strArray) => formatAsNestedEmbeddedCallout(title, strArray, "tip"),
-  nestEmbedWarning: (title, strArray) => formatAsNestedEmbeddedCallout(title, strArray, "warning")
+  nestEmbedWarning: (title, strArray) => formatAsNestedEmbeddedCallout(title, strArray, "warning"),
+  nestEmbedInfo: (title, strArray) => formatAsNestedEmbeddedCallout(title, strArray, "info")
 };
 

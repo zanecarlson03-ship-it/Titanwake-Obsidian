@@ -99,8 +99,17 @@ Renown: "1"
 >> [!tip]- Knockback
 > ![[Knockback]]
 >
+>> [!tip]- Make or Assist a Test
+> ![[Make or Assist a Test]]
+> 
+>> [!tip]- Search for Hidden Creatures
+> ![[Search for Hidden Creatures]]
+> 
 >> [!tip]- Stand Up
 > ![[Stand Up]]
+> 
+>> [!tip]- Use Consumable
+> ![[Use Consumable]]
 >
 
 > [!tip]- Triggers
