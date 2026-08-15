@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bf88f3ea799a1716",
+        "id": "0273bd36b6462c72",
         "type": "tabs",
         "children": [
           {
-            "id": "c1abe4efc2150c5c",
+            "id": "c133cf14a380fd2f",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -16,71 +16,14 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Dink Sawtooth",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Dink Sawtooth.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Dink Sawtooth\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                },
-                {
-                  "title": "Nub",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Nub.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Nub\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                },
-                {
-                  "title": "Mildred Underhill",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Mildred Underhill.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Mildred Underhill\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":97},\"to\":{\"line\":7,\"ch\":97}}}"
-                },
-                {
-                  "title": "Redd Holloman",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Redd Holloman.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Redd Holloman\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":0},\"to\":{\"line\":13,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "_Member index"
-            }
-          },
-          {
-            "id": "b6d896f8674703a6",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "1. Party",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/1. Party.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"1. Party\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "z_Templates/Command.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Command"
+              "title": "New tab"
             }
           }
         ]
@@ -140,7 +83,7 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabeticalReverse"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -165,8 +108,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -195,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "z_Assets/Crew's Ship.png",
+                "file": "2.0 Mechanics/2.1 Players/Classes/Classes By Level/Fury/1st Level Features.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -205,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Crew's Ship"
+              "title": "Backlinks for 1st Level Features"
             }
           },
           {
@@ -292,17 +234,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
+                "file": "2.0 Session Journals/Session 0 planning.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Session 0 planning"
             }
           },
           {
-            "id": "b3da545661287e63",
+            "id": "f21bb8518a2c3768",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -321,7 +263,7 @@
             }
           },
           {
-            "id": "e80b5c533532432c",
+            "id": "a94719c08949b8fc",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -341,31 +283,6 @@
           }
         ],
         "currentTab": 6
-      },
-      {
-        "id": "88d02f1dc7627978",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "291d9cbc26ece2ca",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "fantasy-statblocks-creature-pane",
-              "state": {},
-              "icon": "skull",
-              "title": "Combatant"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
@@ -373,6 +290,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "hex-cartographer:Create Hex Map": false,
+      "templater-obsidian:Templater": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -385,51 +304,47 @@
       "obsidian-kanban:Create new board": false,
       "obsidian-5e-statblocks:Open Creature pane": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false,
-      "hex-cartographer:Create Hex Map": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c1abe4efc2150c5c",
+  "active": "c133cf14a380fd2f",
   "lastOpenFiles": [
-    "z_Scripts/callout.js",
-    "z_Templates/Command.md",
-    "z_Scripts/command.js",
-    "1. Party/1. Party.md",
-    "z_Scripts/Command.js",
-    "z_Scripts/New Text Document.txt",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
-    "z_Templates/Callout.md",
+    "1. Party/Kalon/Commander Kalon (Aidan's Game).md",
+    "1. Party/Kalon/Kalon's Domain Prayer Effects.md",
+    "2.0 Mechanics/Rules/Chapters/Tests.md",
+    "2.0 Mechanics/2.2 Encounters/Conditions/Restrained.md",
+    "2.0 Mechanics/2.1 Players/Features/Conduit/1st-Level Features/Piety.md",
+    "1. Party/Kalon",
+    "2.0 Mechanics/2.1 Players/Features/Conduit/1st-Level Features/Piety/Domain Piety and Effects.md",
+    "2.0 Mechanics/2.2 Encounters/Negotiation/Motivations and Pitfalls/Protection.md",
+    "2.0 Mechanics/2.1 Players/Features/Conduit/1st-Level Features/Piety/Piety Outside of Combat.md",
+    "2.0 Mechanics/2.1 Players/Features/Conduit/1st-Level Features/Piety/Piety in Combat.md",
+    "2.0 Mechanics/2.1 Players/Features/Conduit/1st-Level Features/Piety/Domain Piety And Effects/Protection Domain Piety and Effect.md",
+    "2.0 Mechanics/Rules/Chapters/Classes.md",
+    "2.0 Mechanics/2.1 Players/Classes/Conduit.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Conduit/1st-Level Features/Word of Judgment.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Conduit/9th-Level Features/Word of Weakening.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Conduit/6th-Level Features/Your Story Ends Here.md",
+    "2.0 Mechanics/2.1 Players/Classes/Classes By Level/Conduit/5th Level Features.md",
+    "2.0 Mechanics/2.1 Players/Classes/Classes By Level/Conduit/1st Level Features.md",
     "1. Party/Hailey's Character/Hailey's Character.md",
-    "z_Scripts/calloutTemplate.js",
+    "2.0 Mechanics/2.5 Factions and Groups/The Bloodless/The Bloodless.md",
+    "2.0 Mechanics/2.5 Factions and Groups/The Bloodless",
+    "z_Templates/Command.md",
+    "z_Templates/Callout.md",
+    "z_Scripts/command.js",
+    "z_Scripts/callout.js",
     "z_Scripts",
-    "2.0 Mechanics/Draw Steel Heroes.md",
-    "z_Templates/calloutTemplate.js",
-    "z_Templates/New Text Document.txt",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Nubo.md",
-    "z_Assets/Wing Buffet.PNG",
-    "2.0 Mechanics/2.1 Players/Features/Fury/1st-Level Features/1st-Level Aspect Features/Beast Shape.md",
-    "2.0 Mechanics/2.1 Players/Features/Fury/1st-Level Features/Ferocity.md",
-    "z_Assets/CorvenRules.PNG",
-    "2.0 Mechanics/2.4 NPCs/Varziur Namon.md",
-    "2.0 Mechanics/2.1 Players/Features/Fury/1st-Level Features/Growing Ferocity.md",
-    "2.0 Mechanics/2.1 Players/Ancestries/Polder.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Dink Sawtooth.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Nub.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Mildred Underhill.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/_Member index.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Ygrid Storme.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Sawbones Blackwell.md",
     "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Redd Holloman.md",
-    "1. Party/Jared's Character/Jared's Character.md",
-    "1. Party/Ian's Character/Ian's Character.md",
-    "1. Party/Dylan's Character/Dylan's Character.md",
-    "1. Party/Aidan's Character/Aidan's Character.md",
-    "1. Titanwake/The Bloodless Sea/The Bloodless Sea.md",
-    "2.0 Mechanics/2.0 Homebrew/2.0 Homebrew.md",
-    "2.0 Mechanics/2.0 Homebrew/Hexcrawl Rules/Hexcrawl Rules.md",
-    "2.0 Mechanics/2.4 NPCs/Hagaan.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Zhin-Tao Shinobi/Zhin-Tao Shinobi.md",
-    "1. The Players/Jared's Character/Jared's Character Sheet.pdf",
-    "1. The Players/Ian's Character/Ian's Character Sheet.pdf",
-    "1. The Players/Hailey's Character/Hailey's Character Sheet.pdf",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Nubo.md",
+    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members",
+    "1. Party/Jared's Character",
+    "1. Party/Hailey's Character",
+    "1. Party/Ian's Character",
+    "1. Party/Dylan's Character",
     "z_Assets/Crew's Ship.png"
   ]
 }

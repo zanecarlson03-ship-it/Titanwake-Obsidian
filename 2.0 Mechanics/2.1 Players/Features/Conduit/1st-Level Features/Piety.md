@@ -64,44 +64,4 @@ effects:
       domain effect of your choice (see below).
 
       You lose any remaining piety at the end of the encounter.
-
-      ##### Piety Outside of Combat
-
-      Though you can't gain piety outside of combat, you can use your heroic
-      abilities and effects that cost piety without spending it. Whenever you
-      use an ability or effect outside of combat that costs piety, you can't use
-      that same ability or effect outside of combat again until you earn 1 or
-      more Victories or finish a respite.
-
-      When you use an ability outside of combat that lets you spend unlimited
-      piety on its effect, such as Healing Grace, you can use it as if you had
-      spent an amount of piety equal to your Victories.
-
-      ##### Domain Piety and Effects
-
-      Your choice of domains provides you with two additional ways to earn piety
-      during combat, as triggered by specific events. You might even have a
-      single event trigger both your piety effects. For example, the Sun domain
-      grants piety when a nearby creature takes fire or holy damage, while the
-      War domain grants piety when a nearby creature takes damage of 10 + your
-      level or higher. If you have both those domains and a nearby creature
-      takes an appropriate amount of fire damage, you gain piety from both your
-      domains.
-
-      Additionally, whenever you activate a domain effect by praying for piety,
-      you can choose one of your domains and have that domain's prayer effect
-      take effect immediately.
-
-      ###### Creation Domain Piety and Effect
-  - effect: "###### Death Domain Piety and Effect"
-  - effect: "###### Fate Domain Piety and Effect"
-  - effect: "###### Knowledge Domain Piety and Effect"
-  - effect: "###### Life Domain Piety and Effect"
-  - effect: "###### Love Domain Piety and Effect"
-  - effect: "###### Nature Domain Piety and Effect"
-  - effect: "###### Protection Domain Piety and Effect"
-  - effect: "###### Storm Domain Piety and Effect"
-  - effect: "###### Sun Domain Piety and Effect"
-  - effect: "###### Trickery Domain Piety and Effect"
-  - effect: "###### War Domain Piety and Effect"
 ```

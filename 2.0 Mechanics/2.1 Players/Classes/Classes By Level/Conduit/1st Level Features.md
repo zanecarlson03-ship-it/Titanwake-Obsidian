@@ -95,7 +95,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 - **Piety:** You gain 2 piety the first time in an encounter that an enemy within 10 squares is force moved.
 - **Prayer Effect:** Each enemy in a 3 cube within 10 squares takes lightning damage equal to twice your Intuition score.
 
-###### Sun Domain Piety and Effect
+##### Sun Domain Piety and Effect
 
 - **Piety:** You gain 2 piety the first time in an encounter that an enemy within 10 squares takes fire or holy damage.
 - **Prayer Effect:** One enemy within 10 squares takes fire damage equal to three times your Intuition score.
