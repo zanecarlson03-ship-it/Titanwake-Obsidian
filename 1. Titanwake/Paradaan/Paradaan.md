@@ -1,0 +1,1 @@
+The Great coastal city where the [[Synod of Opulence]] originates. They practically own the city, puppeteering the local ruler. There is no middle class here, only the nobility who can afford the live in the Synod's district, or you were just scraping by, week upon week. Despite being economically bled dry, the lower class here are extremely resilient.  

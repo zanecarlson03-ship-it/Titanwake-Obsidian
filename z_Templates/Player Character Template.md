@@ -16,7 +16,7 @@ renown: "1"
 ---
 | Stamina | Temp Stamina | Recoveries | Piety | Surges | Conditions | Victories |
 | ------- | ------------ | ---------- | ----- | ------ | ---------- | --------- |
-| 29      |              | 1          |       |        |            | 2         |
+|         |              |            |       |        |            |           |
 
 
 <% tp.user.callout.nestEmbedInfo("Details", ["Class", "Subclass", "Ancestry", "Career", "Complication"]) %>
