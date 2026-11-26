@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "97ad21526e447ec4",
+        "id": "3b95ca9e5310ec86",
         "type": "tabs",
         "children": [
           {
-            "id": "39ef42bbc4d21857",
+            "id": "3f8499c55d22b1ad",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -18,530 +18,292 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "Cornath Map TEMP",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Cornath Map TEMP.png\"},\"icon\":\"lucide-image\",\"title\":\"Cornath Map TEMP\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "03 Crows The Ref Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/03 Crows The Ref Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"03 Crows The Ref Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "02 Crows Characters Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/02 Crows Characters Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"02 Crows Characters Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "00 Read Me First Crows Playtest August-September 2026",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/00 Read Me First Crows Playtest August-September 2026.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"00 Read Me First Crows Playtest August-September 2026\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "03 Crows The Ref Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/03 Crows The Ref Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"03 Crows The Ref Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "00 Read Me First Crows Playtest August-September 2026",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/00 Read Me First Crows Playtest August-September 2026.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"00 Read Me First Crows Playtest August-September 2026\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Library Entrance",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Library Entrance.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Blood Library Entrance\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Cornath Map TEMP",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Cornath Map TEMP.png\"},\"icon\":\"lucide-image\",\"title\":\"Cornath Map TEMP\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "README",
+                  "title": "Troubadour",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"README.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"README\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.1 Players/Classes/Troubadour.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Troubadour\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":91,\"ch\":1},\"to\":{\"line\":91,\"ch\":1}},\"scroll\":70.53041666666667}"
                 },
                 {
-                  "title": "04 Crows Dungeons Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Dungeons Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "03 Crows The Ref Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/03 Crows The Ref Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"03 Crows The Ref Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "02 Crows Characters Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/02 Crows Characters Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"02 Crows Characters Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead H",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead H.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead H\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead G",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead G.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead G\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead F",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead F.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead F\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead E",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead E.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead E\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead D",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead D.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead D\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead C",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead C.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead C\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead B",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead B.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead B\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Undead A",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead A.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Undead A\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Floating Manor Crypt Entrance",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Floating Manor Crypt Entrance.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Floating Manor Crypt Entrance\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Library Entrance",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Library Entrance.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Blood Library Entrance\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Creature C",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Creature C.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Blood Creature C\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Creature B",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Creature B.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Blood Creature B\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Creature A",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Creature A.jpg\"},\"icon\":\"lucide-image\",\"title\":\"Blood Creature A\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "00 Read Me First Crows Playtest August-September 2026",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/00 Read Me First Crows Playtest August-September 2026.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"00 Read Me First Crows Playtest August-September 2026\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows The Rules Book for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows The Rules Book for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "00 Read Me First Crows Playtest August-September 2026",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/00 Read Me First Crows Playtest August-September 2026.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"00 Read Me First Crows Playtest August-September 2026\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Blood Library Labels 47x74",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Blood Library Labels 47x74.png\"},\"icon\":\"lucide-image\",\"title\":\"Blood Library Labels 47x74\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/300ppi Gridded/MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_Print_42x24_Blood-Library-Upper\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridless/MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridless_140ppi-VTT_42x24_Blood-Library-Upper\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x65_Blood-Library-Full",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridded/MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x65_Blood-Library-Full.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x65_Blood-Library-Full\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x41_Blood-Library-Lower",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridded/MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x41_Blood-Library-Lower.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x41_Blood-Library-Lower\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x24_Blood-Library-Upper",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Blood Library/Good Maps/140ppi VTT Gridded/MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x24_Blood-Library-Upper.jpg\"},\"icon\":\"lucide-image\",\"title\":\"MAD_MCDM_CROWS_Gridded_140ppi-VTT_42x24_Blood-Library-Upper\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "05 Crows Inventory Cards for Public Playtest 2 - Annotated",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/05 Crows Inventory Cards for Public Playtest 2 - Annotated.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"05 Crows Inventory Cards for Public Playtest 2 - Annotated\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Inventory Cards for POIs and Dungeons",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/04 Crows Inventory Cards for POIs and Dungeons.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Inventory Cards for POIs and Dungeons\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "05 Crows Inventory Cards for Public Playtest 2 - Annotated",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/05 Crows Inventory Cards for Public Playtest 2 - Annotated.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"05 Crows Inventory Cards for Public Playtest 2 - Annotated\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "04 Crows Inventory Cards for POIs and Dungeons",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/04 Crows Inventory Cards for POIs and Dungeons.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"04 Crows Inventory Cards for POIs and Dungeons\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "03 Crows Inventory Cards by Profession for Public Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/03 Crows Inventory Cards by Profession for Public Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"03 Crows Inventory Cards by Profession for Public Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "02 Crows Invetory Cards for Public Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/02 Crows Invetory Cards for Public Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"02 Crows Invetory Cards for Public Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows Inventory Sheet for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/01 Crows Inventory Sheet for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows Inventory Sheet for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "02 Crows Invetory Cards for Public Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/02 Crows Invetory Cards for Public Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"02 Crows Invetory Cards for Public Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "01 Crows Inventory Sheet for Playtest 2",
-                  "icon": "lucide-file-text",
-                  "state": "{\"type\":\"pdf\",\"state\":{\"file\":\"zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/01 Crows Inventory Sheet for Playtest 2.pdf\"},\"icon\":\"lucide-file-text\",\"title\":\"01 Crows Inventory Sheet for Playtest 2\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Session 1",
+                  "title": "Relkar",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 1.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 1\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Aidan's Character/Relkar.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Relkar\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":55,\"ch\":41},\"to\":{\"line\":55,\"ch\":41}},\"scroll\":39.041666666666664}"
                 },
                 {
                   "title": "Session 0 planning",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 0 planning.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 0 planning\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "eState": "{\"cursor\":{\"from\":{\"line\":17,\"ch\":227},\"to\":{\"line\":17,\"ch\":227}},\"scroll\":11.416666666666666}"
                 },
                 {
-                  "title": "Prince Darius",
+                  "title": "Relkar",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Darius.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Darius\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Aidan's Character/Relkar.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Relkar\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":227},\"to\":{\"line\":15,\"ch\":231}},\"scroll\":0}"
                 },
                 {
-                  "title": "Prince Hark",
+                  "title": "Sheet",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Hark.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Hark\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Aidan's Character/Sheet.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Sheet\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":2},\"to\":{\"line\":16,\"ch\":2}}}"
                 },
                 {
-                  "title": "Prince Manwik",
+                  "title": "Sirus",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Manwik.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Manwik\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Hark",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Hark.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Hark\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Manwik",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Manwik.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Manwik\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Hark",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Hark.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Hark\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Darius",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Darius.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Darius\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Manwik",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Manwik.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Manwik\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Hark",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Hark.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Hark\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Prince Darius",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Darius.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Prince Darius\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Untitled",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Mechanics/2.4 NPCs/Untitled.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Untitled\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "Session 1",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 1.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 1\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":43},\"to\":{\"line\":13,\"ch\":43}}}"
-                },
-                {
-                  "title": "Paradaan",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/Paradaan/Paradaan.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Paradaan\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":355},\"to\":{\"line\":0,\"ch\":355}}}"
-                },
-                {
-                  "title": "Session 1",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"2.0 Session Journals/Session 1.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Session 1\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":60},\"to\":{\"line\":5,\"ch\":60}},\"scroll\":0}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Dylan's Character/Sirus.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Sirus\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":32},\"to\":{\"line\":10,\"ch\":32}},\"scroll\":0}"
                 },
                 {
                   "title": "Vey Corvin - Elwin Shiner",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Jared's Character/Vey Corvin - Elwin Shiner.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Vey Corvin - Elwin Shiner\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":102,\"ch\":80},\"to\":{\"line\":102,\"ch\":80}},\"scroll\":45.24956224464271}"
+                  "eState": "{\"cursor\":{\"from\":{\"line\":173,\"ch\":16},\"to\":{\"line\":173,\"ch\":16}},\"scroll\":6.311688311688312}"
                 },
                 {
-                  "title": "Jared's Character",
+                  "title": "18-6",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Party/Jared's Character/Jared's Character.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Jared's Character\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":19},\"to\":{\"line\":4,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea",
+                  "icon": "map",
+                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"HEX- The Bloodless Sea\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea.hexcartographer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"HEX- The Bloodless Sea.hexcartographer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
+                },
+                {
+                  "title": "21-6 Camp",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/21-6 Camp.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"21-6 Camp\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "20-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/20-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"20-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea",
+                  "icon": "map",
+                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"HEX- The Bloodless Sea\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea.hexcartographer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"HEX- The Bloodless Sea.hexcartographer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "21-6 Camp",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/21-6 Camp.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"21-6 Camp\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "18-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "20-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/20-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"20-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "21-6 Camp",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/21-6 Camp.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"21-6 Camp\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "17-8",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/17-8.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"17-8\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea",
+                  "icon": "map",
+                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"HEX- The Bloodless Sea\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea.hexcartographer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"HEX- The Bloodless Sea.hexcartographer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "21-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/21-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"21-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "22-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/22-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"22-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "20-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/20-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"20-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "17-8",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/17-8.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"17-8\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-7",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-7.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-7\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "18-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/18-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"18-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "20-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/20-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"20-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "19-6",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/Hexes/19-6.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"19-6\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea",
+                  "icon": "map",
+                  "state": "{\"type\":\"hex-cartographer\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\"},\"icon\":\"map\",\"title\":\"HEX- The Bloodless Sea\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "HEX- The Bloodless Sea.hexcartographer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"HEX- The Bloodless Sea.hexcartographer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf"
+                "file": "1. Party/Aidan's Character/Relkar.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "04 Crows Dungeons Book for Playtest 2"
+              "icon": "lucide-file",
+              "title": "Relkar"
             }
           }
         ]
@@ -829,7 +591,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 423.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -850,54 +612,55 @@
       "hex-cartographer:Create Hex Map": false
     }
   },
-  "active": "39ef42bbc4d21857",
+  "active": "e80b5c533532432c",
   "lastOpenFiles": [
+    "2.0 Mechanics/2.1 Players/Classes/Troubadour.md",
+    "1. Party/Aidan's Character/Relkar.md",
+    "2.0 Session Journals/Session 0 planning.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Troubadour/1st-Level Features/Choreography.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Troubadour/1st-Level Features/Ballad of the Beast.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Troubadour/1st-Level Features/Artful Flourish.md",
+    "2.0 Mechanics/2.1 Players/Abilities/Troubadour/1st-Level Features/Acrobatics.md",
+    "1. Party/Aidan's Character/Sheet.md",
+    "1. Party/Dylan's Character/Sirus.md",
+    "Complication.md",
+    "Titanborn.md",
+    "2.0 Session Journals/Session 1.md",
+    "0. Scratch Notes/Session 0.md",
+    "0. Scratch Notes/Workbench.md",
+    "0. Scratch Notes/Crew members.md",
+    "0. Scratch Notes/Roadmap.md",
+    "1. Titanwake/Paradaan/Paradaan.md",
+    "1. Party/Jared's Character/Vey Corvin - Elwin Shiner.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/18-6.md",
+    "1. Titanwake/The Bloodless Sea/HEX- The Bloodless Sea.hexcartographer.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/21-6 Camp.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/19-6.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/18-7.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/20-6.md",
+    "1. Titanwake/The Bloodless Sea/Hexes/17-8.md",
+    "z_Assets/18-6.png",
+    "z_Assets/19-6.png",
+    "z_Assets/21-6.png",
+    "1. Titanwake/The Bloodless Sea/Player HEX map.hexcartographer.md",
+    "1. Titanwake/The Bloodless Sea/Hexes",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Maps/Cornath Map TEMP.png",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/04 Crows Dungeons Book for Playtest 2.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/03 Crows The Ref Book for Playtest 2.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/02 Crows Characters Book for Playtest 2.pdf",
-    "z_Templates/Player Character Template.md",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/01 Crows The Rules Book for Playtest 2.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/00 Read Me First Crows Playtest August-September 2026.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Blood Creatures/Blood Library Entrance.jpg",
-    "README.md",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead H.jpg",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead G.jpg",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead F.jpg",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead E.jpg",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead D.jpg",
-    "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead C.jpg",
-    "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead B.jpg",
-    "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Monster Illustrations/Undead/Undead A.jpg",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/05 Crows Inventory Cards for Public Playtest 2 - Annotated.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/04 Crows Inventory Cards for POIs and Dungeons.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/03 Crows Inventory Cards by Profession for Public Playtest 2.pdf",
     "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/02 Crows Invetory Cards for Public Playtest 2.pdf",
-    "zz_Crows/MCDM Crows Public Playtest August-Sept 2026/Inventory Cards/01 Crows Inventory Sheet for Playtest 2.pdf",
-    "2.0 Session Journals/Session 1.md",
-    "2.0 Session Journals/Session 0 planning.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Darius.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Hark.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Valkar Dynasty/Prince Manwik.md",
-    "2.0 Mechanics/2.4 NPCs/Untitled.md",
-    "1. Titanwake/Paradaan/Paradaan.md",
-    "1. Titanwake/Paradaan.md",
-    "1. Party/Ian's Character/Ian's Character.md",
-    "1. Party/Jared's Character/Vey Corvin - Elwin Shiner.md",
-    "1. Party/Jared's Character/Jared's Character.md",
-    "1. Party/Aidan's Character/Untitled.md",
-    "1. Party/Kalon/Commander Kalon (Aidan's Game).md",
-    "1. Party/Kalon/Kalon's Domain Prayer Effects.md",
-    "conflict-files-obsidian-git.md",
-    "1. Party/Hailey's Character/Hailey's Character.md",
-    "z_Templates/Callout.md",
-    "z_Templates/Command.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Members/Ygrid Storme.md",
-    "1. Party/Dylan's Character/Dylan's Character.md",
-    "1. Party/Aidan's Character/Aidan's Character.md",
-    "2.0 Mechanics/2.5 Factions and Groups/Crew/Mission.md",
     "Untitled 1.canvas",
-    "Untitled.canvas",
-    "2026-08-15.md"
+    "Untitled.canvas"
   ]
 }

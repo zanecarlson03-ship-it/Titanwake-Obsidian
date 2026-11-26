@@ -1,6 +1,6 @@
 ---
 type: hexcartographer
-created: 2026-08-09
+created: 2026-11-03
 ---
 
 # HEX- The Bloodless Sea
@@ -31,7 +31,7 @@ created: 2026-08-09
     "2_-4": {
       "q": 2,
       "r": -4,
-      "color": "#3295D2"
+      "color": "#6CC261"
     },
     "2_-3": {
       "q": 2,
@@ -41,9 +41,9 @@ created: 2026-08-09
     "1_-2": {
       "q": 1,
       "r": -2,
-      "color": "#3295D2",
-      "symbol": "ruins",
-      "symbolColor": "#0000ff"
+      "color": "#6CC261",
+      "symbol": "palm",
+      "symbolColor": "#228B22"
     },
     "0_-1": {
       "q": 0,
@@ -65,12 +65,14 @@ created: 2026-08-09
     "2_-2": {
       "q": 2,
       "r": -2,
-      "color": "#3295D2"
+      "color": "#6CC261",
+      "symbol": "palm",
+      "symbolColor": "#228B22"
     },
     "2_-1": {
       "q": 2,
       "r": -1,
-      "color": "#3295D2",
+      "color": "#6CC261",
       "symbol": "mountain",
       "symbolColor": "#000000"
     },
@@ -139,8 +141,8 @@ created: 2026-08-09
       "q": 0,
       "r": 0,
       "color": "#6CC261",
-      "symbol": "tent",
-      "symbolColor": "#CD6155"
+      "symbol": "palm",
+      "symbolColor": "#228B22"
     },
     "-2_-3": {
       "q": -2,
@@ -344,7 +346,7 @@ created: 2026-08-09
     "3_-3": {
       "q": 3,
       "r": -3,
-      "color": "#3295D2"
+      "color": "#6CC261"
     },
     "4_-2": {
       "q": 4,
@@ -354,7 +356,7 @@ created: 2026-08-09
     "3_-1": {
       "q": 3,
       "r": -1,
-      "color": "#3295D2"
+      "color": "#6CC261"
     },
     "-5_-1": {
       "q": -5,
@@ -364,7 +366,7 @@ created: 2026-08-09
     "3_-2": {
       "q": 3,
       "r": -2,
-      "color": "#3295D2"
+      "color": "#6CC261"
     },
     "4_-1": {
       "q": 4,
@@ -891,7 +893,7 @@ created: 2026-08-09
     "4_-4": {
       "q": 4,
       "r": -4,
-      "color": "#3295D2"
+      "color": "#6CC261"
     },
     "3_-4": {
       "q": 3,
@@ -1709,13 +1711,166 @@ created: 2026-08-09
       "shadow": false,
       "shadowDistance": 5,
       "shadowOpatown": 50
+    },
+    {
+      "text": "21-6",
+      "x": -19.679630131675978,
+      "y": 2.8102477991165022,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/21-6 Camp.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "19-6",
+      "x": -17.822055397360014,
+      "y": -50.130632128888514,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/19-6.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "20-6",
+      "x": 27.22413190980215,
+      "y": -25.05337321562298,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/20-6.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "18-6",
+      "x": 27.688525593381144,
+      "y": -77.06546577647002,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/18-6.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "19-7",
+      "x": 71.80592553338532,
+      "y": -50.595025812467505,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/19-7.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "21-7",
+      "x": 71.80592553338532,
+      "y": 0.48827938122154524,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/21-7.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "22-7",
+      "x": 117.31650652412648,
+      "y": 27.423113028803044,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/22-7.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "20-7",
+      "x": 117.78090020770547,
+      "y": -25.05337321562298,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/20-7.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "18-7",
+      "x": 118.07103112193828,
+      "y": -77.9716626016851,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/18-7.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
+    },
+    {
+      "text": "17-8",
+      "x": 163.1342113046676,
+      "y": -102.93910027049458,
+      "size": 6,
+      "link": "1. Titanwake/The Bloodless Sea/Hexes/17-8.md",
+      "color": "#DDC88D",
+      "outline": true,
+      "bold": true,
+      "shadow": false,
+      "shadowDistance": 5,
+      "shadowOpatown": 50
     }
   ],
-  "borders": [],
+  "borders": [
+    {
+      "id": 1,
+      "color": "#6CC261",
+      "dashes": 1,
+      "hexes": [
+        {
+          "q": 0,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "color": "#76a170",
+      "dashes": 1,
+      "hexes": [
+        {
+          "q": 1,
+          "r": 1
+        }
+      ]
+    }
+  ],
   "gridSize": 30,
-  "zoom": 0.6599161961039375,
-  "offX": 604.5,
-  "offY": 403,
+  "zoom": 1.0736289484118582,
+  "offX": 143.02918384316703,
+  "offY": 275.1590772720704,
   "settings": {
     "colorPalette": [
       "#3295D2",
@@ -1786,7 +1941,7 @@ created: 2026-08-09
       "editMode": false,
       "insertAfter": null
     },
-    "masterColor": "#0000ff",
+    "masterColor": "#228B22",
     "editMode": true,
     "hexColorColor": "#6CC261",
     "lastUsedTextSize": 6,
@@ -1798,7 +1953,7 @@ created: 2026-08-09
     "viewportSaved": true,
     "hexOrientation": true
   },
-  "centerWorldX": 0,
-  "centerWorldY": 0
+  "centerWorldX": 81.00640010264497,
+  "centerWorldY": 3.577514124978821
 }
 ```

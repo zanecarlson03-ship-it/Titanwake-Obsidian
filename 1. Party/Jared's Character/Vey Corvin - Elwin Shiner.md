@@ -147,3 +147,41 @@ renown: "1"
 >> [!tip]- Use Consumable
 > ![[Use Consumable]]
 >
+
+
+#### About:
+Family involved with piracy/mercenary work
+
+Blurred sense of morality - 
+
+
+
+Sister particularly important - 10 years older, taught him everything he knows.
+
+Whole family killed in an attack on the seas when he was 19, but he returns as a revenant. That was 6 years ago making him 25 at present.
+
+He retains much of his memory, but those memories are dreamlike. The attack is very foggy, and he doesn't remember much at all.
+
+Has mysterious brand new vambrace that gives him strange abilities.
+
+He felt a calling out to sea. This helped him get out of his depressive state.
+
+Joins crews:
+	1. Captain Hammerhand (pg6)
+		- Abusive
+		- Brute Force power
+		- Really bad relationship
+		- Pyschopathic
+	2. Captain Rook (pg6)
+		- Manipulative
+		- Cunning
+		- Strategy
+		- Sociopathic
+		- Professional relationship remains
+- He learned from them (Need specific lessons)
+
+Receives message - Make a note about this - gives him direction, and knowledge about his power. He also receives a glimpse of the attack that killed his family.
+
+
+
+
