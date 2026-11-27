@@ -89,7 +89,7 @@ Additionally, you gain drama when certain events occur during a combat encounter
 - When you or another hero dies, you gain 10 drama.
 
 When you are dead, you continue to gain drama during combat as long as your body is intact. If you have 30 drama during the encounter in which you died, you can come back to life with 1 Stamina and 0 drama (no action required). If you are still dead after the encounter in which you died, you can't gain drama during future encounters.
-
+ 
 You lose any remaining drama at the end of the encounter.
 
 ##### Drama Outside of Combat
