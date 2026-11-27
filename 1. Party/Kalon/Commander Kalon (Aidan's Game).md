@@ -14,15 +14,16 @@ Stability: 1
 Wealth: "1"
 Renown: "1"
 ---
-
+Horse Stamina: 38
+Chariot Stamina: 150
 
 > [!note] Status
 > 
-
+ 
 
 | Stamina | Temp Stamina | Recoveries | Piety | Surges | Conditions | Victories |
 | ------- | ------------ | ---------- | ----- | ------ | ---------- | --------- |
-| 29      |              | 1          |       |        |            | 2         |
+| 25      |              | 7          | 3     | 2      |            | 1         |
 
 
 > [!note]- Features
